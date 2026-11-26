@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0d1117,003366,005f99&height=280&section=header&text=Adrián%20Hernández%20Padrón&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Agent%20Harnesses%20%7C%20ML%20in%20Production&descAlignY=60&descSize=20&descColor=ffffff)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0d1117,003366,005f99&height=280&section=header&text=Adrián%20Hernández%20Padrón&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%26%20Data%20Scientist%20%7C%20MLOps%20%26%20LLMOps&descAlignY=60&descSize=20&descColor=ffffff)
 
 [![Website](https://img.shields.io/badge/adrihp.dev-365B47?style=for-the-badge&logo=astro&logoColor=white)](https://adrihp.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/adrianhernandezpadron)
@@ -15,7 +15,7 @@
     <td width="60%" valign="top">
       <h2>Hi, I'm Adrián</h2>
       <p>
-        I'm an <b>AI Engineer</b> who builds LLM agents and ML systems that act on real data, and measures whether they work. Physicist by training, based in the Canary Islands.
+        I'm an <b>AI Engineer and Data Scientist</b> who builds LLM agents and ML systems that act on real data, and ships each one with its <b>MLOps or LLMOps</b>: versioning, automated training, experiment tracking and production monitoring. MLflow for classical ML; Logfire and OpenTelemetry tracing of conversations, models, tool calls and token usage for LLM systems. Physicist by training, based in the Canary Islands.
       </p>
       <p>
         For the last year most of my work has been agentic systems. I design and build <a href="https://travelruter.com"><b>Travel Ruter</b></a> end to end: a travel planning product whose PydanticAI agent reads and edits each user's real trip through typed MCP tools, with decision models that select the context each turn needs, a remote MCP server for ChatGPT and Claude, and an evaluation harness that gates every change.
