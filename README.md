@@ -18,10 +18,10 @@
         I'm an <b>AI Engineer and Data Scientist</b> who builds LLM agents and ML systems that act on real data, and ships each one with its <b>MLOps or LLMOps</b>: versioning, automated training, experiment tracking and production monitoring. MLflow for classical ML; Logfire and OpenTelemetry tracing of conversations, models, tool calls and token usage for LLM systems. Physicist by training, based in the Canary Islands.
       </p>
       <p>
-        For the last year most of my work has been agentic systems. I design and build <a href="https://travelruter.com"><b>Travel Ruter</b></a> end to end: a travel planning product whose PydanticAI agent reads and edits each user's real trip through typed MCP tools, with decision models that select the context each turn needs, a remote MCP server for ChatGPT and Claude, and an evaluation harness that gates every change.
+        For the last year most of my work has been agentic systems. I design and build <a href="https://travelruter.com"><b>Travel Ruter</b></a> end to end: a travel planning product whose PydanticAI agent reads and edits each user's real trip through typed MCP tools, with small decision models that answer closed questions, a remote MCP server for ChatGPT and Claude, and an evaluation harness that gates every change.
       </p>
       <p>
-        At Intelequia I lead the Data Science team. I built an agent harness that sets up our data platform projects, taking new project setup from weeks to one day, and we built an anomaly detection system for a fleet of connected machines where classical ML finds the incidents and an LLM categorizes and reports them.
+        At Intelequia I lead Data Science in a multidisciplinary team. I built an agent harness that sets up our data platform projects, taking new project setup from weeks to one day, and we built an anomaly detection system for a fleet of connected machines where physics-informed ML finds the incidents and an LLM categorizes and reports them.
       </p>
       <h3>Writing</h3>
       <ul>
@@ -52,7 +52,7 @@
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
         <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white" />
         <img src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat&logo=kubernetes&logoColor=white" />
-        <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat&logo=argo&logoColor=white" />
+        <img src="https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white" />
         <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat&logo=opentelemetry&logoColor=white" />
       </div>
     </td>
